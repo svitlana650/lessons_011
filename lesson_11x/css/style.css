@@ -1,0 +1,218 @@
+@import url("reset.css");
+/* .wrapper {
+    position: relative;
+    min-height: 100%;
+    overflow: clip;
+    padding-top: 100px;
+
+} */
+.big-title {
+text-align: center;
+font-size: 36px;
+font-weight: 800;
+
+}
+.title {
+text-align: center;
+font-size: 28px;
+font-weight: 800;
+margin-bottom: 30px;
+color: #520202;
+}
+.list {
+padding: 50px;
+}
+.link {
+    font-size: 18px;
+    font-weight: 800;
+}
+.list__link::before {
+    content: "";
+    display: inline-block;
+    /* background-image: url("../img/Check.jpg"); */
+     width: 10px;
+    height: 10px;
+    background-color: rgb(117, 3, 3);
+    border-radius: 50%;
+}
+.sub-title {
+    text-align: center;
+    font-size: 24px;
+    margin: 20px;
+}
+.block {
+width: 300px;
+height: 300px;
+margin: 50px auto;
+}
+.block-1 {
+     background-color: rgba(120, 120, 236, 0.863 );
+}
+.item {
+    padding: 20px;
+width: 300px;
+height: 300px;
+}
+.block-1__item {
+background-color: rgba(124, 211, 116, 0.767);
+}
+.block-1__item {
+ translate: 20px 30px ;
+ transform: scale(-1, 0.5);
+}
+.block-2 {
+    background-color: rgba(120, 222, 236, 0.863);
+}
+.block-2__item {
+background-color: rgba(226, 94, 33, 0.616);
+}
+.block-2__item {
+transform: rotate(20deg);
+}
+.block-3 {
+     background-color: rgba(49, 247, 31, 0.863);
+}
+.block-3__item {
+background-color: rgba(109, 199, 179, 0.479)
+}
+.block-3__item {
+    transform: skew(10deg, 20deg);
+}
+.block-4 {
+        background-color: rgba(194, 128, 214, 0.863);
+}
+.block-4__item{
+background-color: rgba(233, 192, 9, 0.479)
+}
+.block-4__item {
+    transform: rotate(-34deg);
+    transform-origin: 120px 70px;
+}
+.block-5 {
+         background-color: rgba(187, 204, 240, 0.863);
+}
+.block-5 {
+    perspective: 200px;
+perspective-origin: center;
+}
+.block-5__item {
+background-color: rgba(240, 5, 114, 0.507)
+}
+.block-5__item {
+    transform: rotateY(130deg);
+}
+.block-6 {
+       background-color: rgba(250, 39, 39, 0.863);
+  perspective: 200px;
+perspective-origin: center;
+}
+.block-6__item {
+background-color: rgba(196, 247, 11, 0.664)
+}
+.block-6__item {
+    transform: rotate3d(30, 40, 50, 30deg);
+}
+.block-7 {
+background-color: rgba(126, 0, 0, 0.432);
+perspective: 400px;
+transform-style:preserve-3d ;
+margin-bottom: 150px;
+}
+.block-7__item {
+background-color: rgba(250, 73, 4, 0.664);
+transform: rotateY(55deg);
+}
+.box {
+text-align: center;
+margin-bottom: 100px;
+}
+.card {
+    display: inline-block;
+}
+.card__body {
+    position: relative;
+    perspective: 800px;
+}
+.card__back {
+    transform: rotateX(180deg);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.card__front {
+    transition: all 0.3s;
+    overflow: hidden;
+}
+.card__front {
+    backface-visibility: hidden;
+    transform: rotateX(0deg);
+}
+.card__body:hover .card__back {
+    transform: rotateX(0deg);
+}
+.card__body:hover .card__front {
+    transform: rotateX(-180deg);
+}
+
+.train {
+    background-color: rgba(0, 255, 255, 0.233);
+    background-image: url("../img/parovozik.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: relative;
+    width: 600px;
+    height: 400px;
+    margin: 0 auto;
+}
+.train__weels {
+     bottom: 62px;
+     left: 109px;
+  position: absolute;
+  font-size: 0;
+}
+.train__weel {
+     display: inline-block;
+    width: 79px;
+    height: 79px;
+    background-color:rgb(167, 104, 33);
+    border-radius: 50%;
+}
+.train__center-weel {
+width: 24px;
+height: 24px;
+border-radius: 50%;
+ position: relative;
+top: 50%;
+left: 50%;
+translate: -50% -50%;
+   border: 12px solid rgba(231, 29, 29, 0.959);
+    outline:18px dashed  rgb(248, 232, 6);
+}
+.train__big-weel {
+    display: inline-block;
+    width: 140px;
+height: 140px;
+border-radius: 50%;
+background-color: rgb(167, 104, 33 );
+
+}
+.train__center-bigweel {
+    width: 34px;
+height: 34px;
+border-radius: 50%;
+ position: relative;
+top: 50%;
+left: 50%;
+translate: -50% -50%;
+   border: 20px solid rgb(20, 100, 40);
+    outline:31px dashed  rgb(248, 232, 6);
+}
+.train__weel:hover {
+     transform: rotate(-1440deg);
+    transition: all 7s;
+}
+.train__big-weel:hover {
+     transform: rotate(-1440deg);
+    transition: all 8s;
+}
+
